@@ -33,7 +33,7 @@ function AboutPage() {
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
               Spanish+Media is a Chicago-based U.S. Hispanic digital marketing
               agency that plans, buys, and optimizes search, social, and retail
-              media for brands that need customers, not awareness.
+              media for nationwide brands that need customers, not awareness.
             </p>
           </div>
         </section>
