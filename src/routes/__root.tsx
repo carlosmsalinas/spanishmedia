@@ -49,6 +49,10 @@ export const Route = createRootRoute({
             postalCode: "60661",
             addressCountry: "US",
           },
+          areaServed: {
+            "@type": "Country",
+            name: "United States",
+          },
         },
       } as any,
       {

@@ -37,7 +37,7 @@ function ServicesPage() {
               By combining an exceptional knowledge of U.S. Hispanic consumer
               behavior, innovative digital content, and precise AI targeted
               campaigns, we help brands achieve trackable business growth from
-              today's U.S. Hispanic market. That is U.S. Hispanic performance
+              today's U.S. Hispanic market nationwide. That is U.S. Hispanic performance
               marketing.
             </p>
           </div>

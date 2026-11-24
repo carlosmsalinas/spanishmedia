@@ -83,7 +83,7 @@ function Hero() {
         <p className="reveal reveal-d2 mt-5 max-w-xl text-base leading-relaxed text-foam/80 sm:text-lg">
           Spanish+Media is a Chicago-based U.S. Hispanic digital marketing
           agency that plans, buys, and optimizes search, social, and retail
-          media for brands that need customers, not awareness.
+          media for nationwide brands that need customers, not awareness.
         </p>
         <div className="reveal reveal-d3 mt-8 flex flex-wrap gap-3">
           <Button asChild size="lg">
