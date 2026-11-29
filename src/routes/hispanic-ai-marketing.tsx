@@ -37,8 +37,8 @@ function ServicesPage() {
               By combining an exceptional knowledge of U.S. Hispanic consumer
               behavior, innovative digital content, and precise AI targeted
               campaigns, we help brands achieve trackable business growth from
-              today's U.S. Hispanic market nationwide. That is U.S. Hispanic performance
-              marketing.
+              today's U.S. Hispanic market, nationwide. That is U.S. Hispanic
+              performance marketing.
             </p>
           </div>
         </section>
@@ -73,7 +73,7 @@ function ServicesPage() {
                 Meet Maya AI
               </p>
               <h2 className="mt-3 font-display text-4xl text-ink sm:text-5xl">
-                Hit your U.S. Hispanic marketing goals with AI.
+                Be there when your Hispanic customers are ready to choose.
               </h2>
               <p className="mt-5 text-base leading-relaxed text-muted">
                 Maya AI allows us to plan and propose multi-channel digital

@@ -51,8 +51,8 @@ export const capabilities = [
     body: "Reach U.S. Hispanics as they search for your products or services on Google, Bing, and YouTube.",
   },
   {
-    title: "SEO",
-    body: "Own the Spanish-language queries customers already type, so paid search is not carrying the category alone.",
+    title: "SEO & AI Ranking",
+    body: "Own the Spanish-language queries customers already type, and the AI answers that surface them, so paid search is not carrying the category alone.",
   },
   {
     title: "Paid Social",
