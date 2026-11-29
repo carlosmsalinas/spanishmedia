@@ -44,7 +44,7 @@ export const services = [
 export const capabilities = [
   {
     title: "Discovery and Strategy",
-    body: "For brands that need a clear starting point. We define who the Hispanic customer is, why they’d switch, and which channels should carry the offer—then hand you a plan you can buy against.",
+    body: "For brands that need a clear starting point. We define who the Hispanic customer is, why they’d switch, and which channels should carry the offer.",
   },
   {
     title: "Paid Search",
