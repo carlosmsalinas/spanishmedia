@@ -38,6 +38,11 @@ export function SiteFooter() {
                 Hispaniverse
               </a>
             </li>
+            <li>
+              <Link to="/contact" className="text-ink hover:text-chile">
+                Contact
+              </Link>
+            </li>
           </ul>
         </div>
         <div className="md:col-span-4">
@@ -52,18 +57,16 @@ export function SiteFooter() {
             ))}
           </p>
           <p className="mt-3 text-sm text-muted">{contact.hours}</p>
+          <p className="mt-6 text-xs font-semibold tracking-[0.16em] text-muted uppercase">
+            New Business
+          </p>
+          <p className="mt-3 text-sm text-ink">Carlos M. Salinas</p>
           <a
-            href={`mailto:${contact.newBusiness}`}
-            className="mt-3 block text-sm text-chile hover:text-chile-deep"
+            href="mailto:csalinas@spanishmedia.com"
+            className="mt-1 block text-sm text-chile hover:text-chile-deep"
           >
-            {contact.newBusiness}
+            csalinas@spanishmedia.com
           </a>
-          <Link
-            to="/contact"
-            className="mt-3 block text-sm text-ink hover:text-chile"
-          >
-            Contact
-          </Link>
         </div>
       </div>
       <div className="border-t border-line">
